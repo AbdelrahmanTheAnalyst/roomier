@@ -208,6 +208,8 @@ code, kbd { font: 0.88em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace
 @media (max-width: 760px) { .privacy { grid-template-columns: minmax(0, 1fr); } }
 .first { max-width: 980px; margin: clamp(40px, 5vw, 64px) auto 0; text-align: left; padding: clamp(22px, 3vw, 34px); border-radius: 18px; background: var(--bg); color: var(--ink); }
 .first h3 { font-size: 22px; }
+.never .only { margin-top: 12px; color: var(--on-teal-mute); font-size: 15px; }
+.get .lead { text-wrap: balance; }
 .first > p { color: var(--mute); margin-top: 8px; }
 .first ol { margin: 18px 0 0; padding-left: 1.4em; display: grid; gap: 10px; }
 .first ol li::marker { font-weight: 700; color: var(--step); }

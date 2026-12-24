@@ -10,7 +10,13 @@ Roomier is a cleaner, so the most important thing it does is *not* remove the wr
 4. **Trash.** Items are moved to the Trash with macOS's own Trash API, so Finder's Put Back works too. Roomier records each one in History with its own **Put Back** button.
 5. **Dry run.** Until you turn dry run off (Settings > Safety), steps 1 to 3 happen but step 4 is only simulated. Dry run is on for every new install.
 
-Permanent delete exists for exactly one case: **Safe caches**, and only if you switch on "Delete Safe caches immediately". It is off by default. Everything else always goes to the Trash.
+Everything goes to the Trash except these, which can't be put back:
+
+- **Safe caches**, only if you switch on "Delete Safe caches right away". It is off by default.
+- **Homebrew, Xcode simulators and Docker**, which are cleaned by [their own tools](#tools-that-clean-their-own-files).
+- What is already in the Trash, when you choose to empty it.
+
+The preview names them before you clean.
 
 Roomier never cleans by itself. The weekly scan only updates the numbers.
 

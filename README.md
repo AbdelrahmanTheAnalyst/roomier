@@ -41,7 +41,7 @@ Roomier maps everything that takes space on a Mac, from apps and big files to ca
 - **Preview before every clean.** Nothing goes without a list of exactly what will go.
 - **Trash, not delete.** Files go to the Trash, and History has Put Back for each one. A few things are cleaned by their own tool (Homebrew, Xcode simulators, Docker images); those can't be put back, and neither can Safe caches if you choose to delete them right away (off by default). Roomier says so before you clean.
 - **Dry run first.** Every clean is only simulated until you turn dry run off.
-- **Your work is protected.** Folders you protect, code projects, Blender files and their renders, iCloud Drive, Photos and Music libraries, keychains, Mail, Messages and iPhone backups are never touched.
+- **Your work is protected.** Folders you protect, your files in git projects, Blender files and their renders, iCloud Drive, Photos and Music libraries, keychains, Mail, Messages and iPhone backups are never touched. Inside a git project, Roomier can clean only build folders, like `node_modules`, and only when git ignores the folder and nothing is left uncommitted.
 
 Every rule is listed in [SAFETY.md](SAFETY.md).
 
