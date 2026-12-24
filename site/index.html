@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roomier: see what fills your Mac</title>
+<meta name="claude:search" content="Product page for Roomier, a Mac app that maps what fills the disk and clears caches and leftovers safely. It shows the app window, an interactive storage map of a made-up Mac, the safety rules, developer cleanup, app uninstalling, every screen, a free download and common questions. Violet and teal page in the style of a Mac utility's website, with light and dark modes.">
+<meta name="description" content="Roomier maps everything that takes space on your Mac and clears the parts that are safe to clear. Files go to the Trash first, so you can put them back. Free while in beta, for macOS 13 or later.">
+<meta name="theme-color" content="#4a44d8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Roomier: see what fills your Mac. Clear it safely.">
+<meta property="og:description" content="A storage map and a careful cleaner for macOS. Free while in beta.">
+<meta property="og:url" content="https://roomier-mac.vercel.app/">
+<meta property="og:image" content="https://roomier-mac.vercel.app/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+<div class="top" id="topbar">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="#top"><img src="img/icon-256.png" alt="" width="34" height="34"><span>Roomier</span></a>
+    <div class="links">
+      <a href="#map">Storage map</a>
+      <a href="#safety">Safety</a>
+      <a href="#developers">Developers</a>
+      <a href="#apps">Apps</a>
+      <a href="#faq">Questions</a>
+    </div>
+    <a class="btn small" href="#download">Download</a>
+  </nav>
+</div>
+
+<header class="hero band">
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1>See what fills your Mac. Clear it safely.</h1>
+      <p class="lead">Roomier maps everything that takes space on your Mac, from apps and big files to caches and Xcode leftovers, and clears the parts that are safe to clear. Files go to the Trash first, so you can put them back.</p>
+      <div class="cta">
+        <a class="btn" href="#download"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 2a1 1 0 0 1 1 1v8.6l2.8-2.8a1 1 0 1 1 1.4 1.4l-4.5 4.5a1 1 0 0 1-1.4 0L4.8 10.2a1 1 0 1 1 1.4-1.4L9 11.6V3a1 1 0 0 1 1-1zM3 16a1 1 0 0 1 1-1h12a1 1 0 1 1 0 2H4a1 1 0 0 1-1-1z"/></svg>Download for Mac</a>
+        <span class="fine">Free while in beta · macOS 13 or later · Apple silicon and Intel</span>
+      </div>
+    </div>
+    <figure class="hero-shot shot">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1200px) 1100px, 92vw" srcset="img/shots/overview-dark-1280.webp 1280w, img/shots/overview-dark-2560.webp 2560w">
+        <img src="img/shots/overview-1280.webp" sizes="(min-width: 1200px) 1100px, 92vw" srcset="img/shots/overview-1280.webp 1280w, img/shots/overview-2560.webp 2560w" width="1280" height="800" alt="Roomier's Overview: free space, what Smart Clean would free, items worth a look, the biggest apps and files.">
+      </picture>
+    </figure>
+  </div>
+</header>
+
+<section id="map" class="band">
+  <div class="wrap split">
+    <div class="copy">
+      <p class="kicker">Storage map</p>
+      <h2>Every gigabyte, in one map</h2>
+      <p class="lead">Each folder, app and big file is a block sized by the space it takes, so the biggest things are the easiest to see. Click a block to look inside.</p>
+      <ul class="points">
+        <li><b>Not only junk.</b> Your videos, apps and projects show up too, so you know what really fills the disk. Roomier explains what each thing is and what happens if it goes.</li>
+        <li><b>What changed.</b> Each map is compared with one from a day or more before: what grew, what shrank, and by how much.</li>
+        <li><b>Largest files by kind.</b> Every file over 100 MB: videos, photos, disk images, archives and more, with Quick Look to check before you decide.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="mapbox">
+        <div class="mapbar"><div class="crumbs" id="crumbs"><span>This Mac</span><span>›</span><b>Home (alex)</b></div><span id="maptotal">361.36 GB</span></div>
+        <div class="map" id="minimap" role="group" aria-label="Example storage map of a made-up Mac. Use the blocks to look inside folders.">
+          <noscript><img src="img/shots/storage-map-1280.webp" width="1280" height="800" alt="Roomier's storage map"></noscript>
+        </div>
+        <p class="mapinfo" id="mapinfo" aria-live="polite">Hover or tap a block to see what it is. Click a folder to look inside.</p>
+      </div>
+      <p class="note">The made-up Mac from the pictures on this page, block for block. Roomier draws the same map of yours.</p>
+    </div>
+  </div>
+</section>
+
+<section id="safety" class="band safety">
+  <div class="wrap">
+    <p class="kicker">Safety</p>
+    <h2>Built never to remove the wrong thing</h2>
+    <p class="lead" style="margin-top:20px">A cleaner earns trust by what it leaves alone. In Roomier one safety guard decides what may go. It checks every item when it is found, and again right before anything happens.</p>
+    <ol class="steps">
+      <li><h3>Scan</h3><p>Every item is marked Safe, Your call or Protected, with the reason.</p></li>
+      <li><h3>Preview</h3><p>Nothing goes without a list of exactly what will go and the space it frees.</p></li>
+      <li><h3>Check again</h3><p>Right before acting, every item is checked again. Anything that changed is skipped.</p></li>
+      <li><h3>Trash</h3><p>Files go to macOS's own Trash, not straight to deletion. Anything a tool cleans by itself is named first.</p></li>
+      <li><h3>Put Back</h3><p>History lists every clean, with Put Back for anything still in the Trash.</p></li>
+    </ol>
+    <div class="safe-grid">
+      <figure class="shot" style="margin:0">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1200px) 620px, (min-width: 900px) 52vw, 92vw" srcset="img/shots/smart-clean-preview-dark-1280.webp 1280w, img/shots/smart-clean-preview-dark-2560.webp 2560w">
+          <img src="img/shots/smart-clean-preview-1280.webp" sizes="(min-width: 1200px) 620px, (min-width: 900px) 52vw, 92vw" srcset="img/shots/smart-clean-preview-1280.webp 1280w, img/shots/smart-clean-preview-2560.webp 2560w" width="1280" height="800" alt="The Smart Clean preview: every item that will go, its size, and the total, before anything moves." loading="lazy">
+        </picture>
+      </figure>
+      <div>
+        <div class="tiers">
+          <div class="tier"><span class="pill safe">Safe</span><p>Apps and tools recreate it by themselves, like caches and the build output of old projects. Ticked for you.</p></div>
+          <div class="tier"><span class="pill call">Your call</span><p>It comes back, but at a cost: a download, a rebuild, an old Xcode archive. Never ticked for you.</p></div>
+          <div class="tier"><span class="pill prot">Protected</span><p>Shown so you know what uses the space, but never removed. A lock says why.</p></div>
+        </div>
+        <div class="never">
+          <h3>Never touched, whatever the settings say</h3>
+          <ul class="chips">
+            <li>Folders you protect</li><li>Your code projects</li><li>Blender files and their renders</li>
+            <li>iCloud Drive</li><li>Photos and Music libraries</li><li>Keychains</li><li>Mail and Messages</li><li>iPhone and iPad backups</li>
+          </ul>
+        </div>
+        <p class="dry"><b>Simulate first.</b> Dry run is on when you install Roomier: every clean is only simulated until you switch it off in Settings.</p>
+        <a class="more" href="https://github.com/AbdelrahmanTheAnalyst/roomier/blob/main/SAFETY.md">Read every safety rule</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="developers" class="band">
+  <div class="wrap">
+    <div class="split flip">
+      <div class="copy">
+        <p class="kicker">For developers</p>
+        <h2>Made for Macs that build things</h2>
+        <p class="lead">Developer tools keep copies of everything. Roomier knows which ones they recreate by themselves, and where a tool has its own clean command, Roomier runs that instead of deleting files.</p>
+      </div>
+      <figure class="shot" style="margin:0">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1200px) 680px, (min-width: 900px) 56vw, 92vw" srcset="img/shots/xcode-dark-1280.webp 1280w, img/shots/xcode-dark-2560.webp 2560w">
+          <img src="img/shots/xcode-1280.webp" sizes="(min-width: 1200px) 680px, (min-width: 900px) 56vw, 92vw" srcset="img/shots/xcode-1280.webp 1280w, img/shots/xcode-2560.webp 2560w" width="1280" height="800" alt="The Xcode section: build data, device support, archives and simulator runtimes, each with its size and when it was last used." loading="lazy">
+        </picture>
+      </figure>
+    </div>
+    <div class="tools">
+      <div class="tool"><h3>Xcode</h3><p>Build data, old device support, archives and simulators. The simulator runtime Xcode uses always stays, so your builds keep working.</p></div>
+      <div class="tool"><h3>Package caches</h3><p>npm, Yarn, pip, uv, Cargo, Swift packages and Homebrew downloads. Each tool fetches what it needs again.</p></div>
+      <div class="tool"><h3>Docker</h3><p>The build cache and images no container uses, cleaned by Docker's own commands. Never containers or volumes.</p></div>
+      <div class="tool"><h3>AI models</h3><p>Hugging Face, Ollama, LM Studio, PyTorch and Whisper downloads, with their size and when they were last used.</p></div>
+      <div class="tool"><h3>Finished projects</h3><p><code>node_modules</code>, build folders and virtual environments, only when git says the folder is ignored and nothing is left uncommitted.</p></div>
+      <div class="tool"><h3>Command line</h3><p><code>roomier-cli</code> comes inside the app and prints the same scans as text. It has no command that removes anything.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="apps" class="band" style="padding-top:0">
+  <div class="wrap split">
+    <div class="copy">
+      <p class="kicker">Apps</p>
+      <h2>Apps by size and last use</h2>
+      <p class="lead">See every app with its size, the data it keeps in your Library, and when you last opened it.</p>
+      <ul class="points">
+        <li><b>Uninstall with its data.</b> The app goes to the Trash, and you pick which of its data goes too. Caches, cookies and logs are ticked; support files are your call; containers and preferences always stay.</li>
+        <li><b>App leftovers.</b> Data left behind by apps you already deleted, once nothing in it changed for 30 days and no app from the same developer is still installed.</li>
+        <li><b>Space macOS looks after.</b> iPhone backups, iCloud Drive, Photos, Mail and Messages, with their sizes and a button to where you can shrink them.</li>
+      </ul>
+    </div>
+    <figure class="shot" style="margin:0">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1200px) 680px, (min-width: 900px) 56vw, 92vw" srcset="img/shots/uninstall-dark-1280.webp 1280w, img/shots/uninstall-dark-2560.webp 2560w">
+        <img src="img/shots/uninstall-1280.webp" sizes="(min-width: 1200px) 680px, (min-width: 900px) 56vw, 92vw" srcset="img/shots/uninstall-1280.webp 1280w, img/shots/uninstall-2560.webp 2560w" width="1280" height="800" alt="Uninstalling an app: the app and each of its data folders with a checkbox and a size." loading="lazy">
+      </picture>
+    </figure>
+  </div>
+</section>
+
+<section id="screens" class="band screens">
+  <div class="wrap screens-head">
+    <div>
+      <p class="kicker">Every screen</p>
+      <h2>A closer look</h2>
+    </div>
+    <div class="arrows">
+      <button type="button" id="prev" aria-label="Previous picture"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12.5 4.5 7 10l5.5 5.5"/></svg></button>
+      <button type="button" id="next" aria-label="Next picture"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7.5 4.5 13 10l-5.5 5.5"/></svg></button>
+    </div>
+  </div>
+  <div class="rail" id="rail" tabindex="0" aria-label="Pictures of Roomier's screens">
+    <figure>
+      <div class="shot"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="img/shots/storage-map-dark-1280.webp 1280w, img/shots/storage-map-dark-2560.webp 2560w" sizes="min(78vw, 760px)">
+        <img src="img/shots/storage-map-1280.webp" srcset="img/shots/storage-map-1280.webp 1280w, img/shots/storage-map-2560.webp 2560w" sizes="min(78vw, 760px)" width="1280" height="800" alt="The storage map" loading="lazy">
+      </picture></div>
+      <figcaption><b>Storage map.</b> Every folder as blocks you can click into.</figcaption>
+    </figure>
+    <figure>
+      <div class="shot"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="img/shots/apps-dark-1280.webp 1280w, img/shots/apps-dark-2560.webp 2560w" sizes="min(78vw, 760px)">
+        <img src="img/shots/apps-1280.webp" srcset="img/shots/apps-1280.webp 1280w, img/shots/apps-2560.webp 2560w" sizes="min(78vw, 760px)" width="1280" height="800" alt="The Apps list" loading="lazy">
+      </picture></div>
+      <figcaption><b>Apps.</b> Size, data in your Library and last use.</figcaption>
+    </figure>
+    <figure>
+      <div class="shot"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="img/shots/largest-files-dark-1280.webp 1280w, img/shots/largest-files-dark-2560.webp 2560w" sizes="min(78vw, 760px)">
+        <img src="img/shots/largest-files-1280.webp" srcset="img/shots/largest-files-1280.webp 1280w, img/shots/largest-files-2560.webp 2560w" sizes="min(78vw, 760px)" width="1280" height="800" alt="Largest Files" loading="lazy">
+      </picture></div>
+      <figcaption><b>Largest files.</b> Everything over 100 MB, by kind.</figcaption>
+    </figure>
+    <figure>
+      <div class="shot"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="img/shots/developer-caches-dark-1280.webp 1280w, img/shots/developer-caches-dark-2560.webp 2560w" sizes="min(78vw, 760px)">
+        <img src="img/shots/developer-caches-1280.webp" srcset="img/shots/developer-caches-1280.webp 1280w, img/shots/developer-caches-2560.webp 2560w" sizes="min(78vw, 760px)" width="1280" height="800" alt="Developer Caches" loading="lazy">
+      </picture></div>
+      <figcaption><b>Developer caches.</b> Package managers, Homebrew and Docker.</figcaption>
+    </figure>
+    <figure>
+      <div class="shot"><img src="img/shots/ai-models-1280.webp" srcset="img/shots/ai-models-1280.webp 1280w, img/shots/ai-models-2560.webp 2560w" sizes="min(78vw, 760px)" width="1280" height="800" alt="AI Models" loading="lazy"></div>
+      <figcaption><b>AI models.</b> Downloaded models by size and last use.</figcaption>
+    </figure>
+    <figure>
+      <div class="shot"><img src="img/shots/downloads-1280.webp" srcset="img/shots/downloads-1280.webp 1280w, img/shots/downloads-2560.webp 2560w" sizes="min(78vw, 760px)" width="1280" height="800" alt="Downloads" loading="lazy"></div>
+      <figcaption><b>Downloads.</b> Installers, opened archives and files you haven't opened in months.</figcaption>
+    </figure>
+    <figure>
+      <div class="shot"><img src="img/shots/duplicates-1280.webp" srcset="img/shots/duplicates-1280.webp 1280w, img/shots/duplicates-2560.webp 2560w" sizes="min(78vw, 760px)" width="1280" height="800" alt="Duplicates" loading="lazy"></div>
+      <figcaption><b>Duplicates.</b> Identical files, checked byte for byte. One copy always stays.</figcaption>
+    </figure>
+    <figure>
+      <div class="shot"><img src="img/shots/app-leftovers-1280.webp" srcset="img/shots/app-leftovers-1280.webp 1280w, img/shots/app-leftovers-2560.webp 2560w" sizes="min(78vw, 760px)" width="1280" height="800" alt="App Leftovers" loading="lazy"></div>
+      <figcaption><b>App leftovers.</b> Data from apps that are no longer on the Mac.</figcaption>
+    </figure>
+    <figure>
+      <div class="shot"><img src="img/shots/history-1280.webp" srcset="img/shots/history-1280.webp 1280w, img/shots/history-2560.webp 2560w" sizes="min(78vw, 760px)" width="1280" height="800" alt="History" loading="lazy"></div>
+      <figcaption><b>History.</b> Every clean, item by item, with Put Back.</figcaption>
+    </figure>
+    <figure>
+      <div class="shot"><img src="img/shots/settings-1280.webp" srcset="img/shots/settings-1280.webp 1280w, img/shots/settings-2560.webp 2560w" sizes="min(78vw, 760px)" width="1280" height="800" alt="Settings" loading="lazy"></div>
+      <figcaption><b>Settings.</b> Dry run, protected folders and alerts.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="download" class="band get">
+  <div class="wrap">
+    <h2>Free while in beta</h2>
+    <p class="lead">Download Roomier, drag it to Applications, and see your Mac's storage in a minute.</p>
+    <div class="cta">
+      <a class="btn" href="https://github.com/AbdelrahmanTheAnalyst/roomier/releases/latest/download/Roomier.zip"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 2a1 1 0 0 1 1 1v8.6l2.8-2.8a1 1 0 1 1 1.4 1.4l-4.5 4.5a1 1 0 0 1-1.4 0L4.8 10.2a1 1 0 1 1 1.4-1.4L9 11.6V3a1 1 0 0 1 1-1zM3 16a1 1 0 0 1 1-1h12a1 1 0 1 1 0 2H4a1 1 0 0 1-1-1z"/></svg>Download Roomier</a>
+    </div>
+    <div class="facts"><span>Version 1.0</span><span>macOS 13 Ventura or later</span><span>Apple silicon and Intel</span></div>
+
+    <div class="privacy" id="privacy">
+      <div><h3>No account</h3><p>Open it and use it. There is nothing to sign up for.</p></div>
+      <div><h3>No tracking</h3><p>No analytics, no ads, no crash reports sent anywhere.</p></div>
+      <div><h3>Nothing leaves your Mac</h3><p>Roomier works offline. Your files and your map stay with you.</p></div>
+    </div>
+
+    <div class="first">
+      <h3>Opening it the first time</h3>
+      <p>Roomier isn't notarized by Apple yet, so the first time you open it, macOS says it can't check it for malware. That's expected. To open it:</p>
+      <ol>
+        <li>Click <b>Done</b> (not Move to Trash).</li>
+        <li>Open <b>System Settings › Privacy &amp; Security</b> and scroll down. Next to "Roomier" was blocked, click <b>Open Anyway</b>.</li>
+        <li>Click <b>Open Anyway</b> again and confirm with Touch ID or your password.</li>
+      </ol>
+      <p style="margin-top:16px">Or do the same in Terminal, after moving Roomier to Applications:</p>
+      <div class="term">
+        <pre><code id="cmd">xattr -dr com.apple.quarantine /Applications/Roomier.app &amp;&amp; open /Applications/Roomier.app</code></pre>
+        <button type="button" id="copy">Copy</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="band">
+  <div class="wrap">
+    <p class="kicker">Questions</p>
+    <h2>Good to know</h2>
+    <div class="qa">
+      <div><h3>Why does it ask for Full Disk Access?</h3><p>macOS hides parts of your Library and the Trash from apps without it, so Roomier can't measure or clean them. Without it, Roomier leaves those folders out and tells you so.</p></div>
+      <div><h3>Why isn't it on the App Store?</h3><p>App Store apps live in a sandbox that can't see most of your Mac, so a storage map and cleaner can't work there. You download Roomier from this page instead.</p></div>
+      <div><h3>Can I undo a clean?</h3><p>Yes. Items go to the Trash, and History has a Put Back button for each one. A few things are cleaned by their own tool, like Homebrew, Xcode simulators and Docker images. Those can't be put back, and Roomier says so before you clean.</p></div>
+      <div><h3>Does it clean by itself?</h3><p>Never. It can scan once a week and warn you when space runs low, but every clean waits for you and shows a preview first.</p></div>
+      <div><h3>Which Macs does it run on?</h3><p>Any Mac with macOS 13 Ventura or later, with Apple silicon or Intel. The download is one app for both.</p></div>
+      <div><h3>Is it really free?</h3><p>Yes, while Roomier is in beta. There are no limits, ads or sign-ups.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top"><img src="img/icon-256.png" alt="" width="28" height="28"><span>Roomier</span></a>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="https://github.com/AbdelrahmanTheAnalyst/roomier">GitHub</a>
+      <a href="https://github.com/AbdelrahmanTheAnalyst/roomier/issues">Report a problem</a>
+    </nav>
+    <p class="credit">© 2026 · Built by <a href="https://abdelrahman-automation-demos.vercel.app">Abdelrahman S.</a></p>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roomier privacy policy</title>
+<meta name="claude:search" content="Privacy policy for Roomier, a Mac storage map and cleaner. It explains that the app collects nothing and works offline, what it keeps on the Mac, the permissions it asks for, and how the website is hosted. Plain text page.">
+<meta name="description" content="Roomier collects nothing. It works offline, and your files and storage map never leave your Mac.">
+<link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="top">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="index.html"><img src="img/icon-256.png" alt="" width="34" height="34"><span>Roomier</span></a>
+    <a class="btn small" href="index.html#download">Download</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <article class="doc">
+    <h1>Privacy policy</h1>
+    <p class="updated">Last updated 24 December 2026</p>
+
+    <p><b>The short version: Roomier collects nothing.</b> It works offline on your Mac. Your files, your storage map and your cleaning history never leave it.</p>
+
+    <h2>The app</h2>
+    <ul>
+      <li>Roomier has no account, no analytics, no advertising and no crash reporting. It does not connect to the internet.</li>
+      <li>It reads file and folder names, sizes and dates on your Mac to draw the storage map and find things to clean. This happens only on your Mac.</li>
+      <li>When you clean, it moves items to the Trash on your Mac, or runs a tool's own clean command (such as Homebrew or Docker) on your Mac.</li>
+    </ul>
+
+    <h2>What it keeps on your Mac</h2>
+    <p>Everything Roomier remembers is in one folder, <code>~/Library/Application Support/Roomier</code>:</p>
+    <ul>
+      <li>your settings, such as dry run, protected folders and alerts,</li>
+      <li>the history of your cleans, used for Put Back,</li>
+      <li>earlier storage maps, used to show what changed.</li>
+    </ul>
+    <p>You can delete that folder at any time. Roomier then starts fresh.</p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><b>Full Disk Access</b> lets Roomier see and size the parts of your Library and the Trash that macOS hides from other apps.</li>
+      <li><b>Automation (Finder)</b> is used to empty the Trash when you ask, and to move an item to the Trash when macOS needs Finder for it.</li>
+      <li><b>Notifications</b> are used for the low-space alert.</li>
+    </ul>
+    <p>You can turn each of these off in System Settings › Privacy &amp; Security.</p>
+
+    <h2>This website</h2>
+    <p>This site has no cookies, no analytics and no tracking scripts. It is hosted by Vercel, which handles standard request data such as IP addresses to deliver the pages and protect them from abuse (see <a href="https://vercel.com/legal/privacy-policy">Vercel's privacy policy</a>). The download is served by GitHub (see <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>).</p>
+
+    <h2>Changes and questions</h2>
+    <p>If this policy changes, the new version will be on this page with a new date. Questions are welcome as an issue on <a href="https://github.com/AbdelrahmanTheAnalyst/roomier/issues">GitHub</a>.</p>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="index.html"><img src="img/icon-256.png" alt="" width="28" height="28"><span>Roomier</span></a>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="https://github.com/AbdelrahmanTheAnalyst/roomier">GitHub</a>
+    </nav>
+    <p class="credit">© 2026 · Built by <a href="https://abdelrahman-automation-demos.vercel.app">Abdelrahman S.</a></p>
+  </div>
+</footer>
+</body>
+</html>
