@@ -75,7 +75,7 @@ Some things are best removed by their own tool, so Roomier runs the tool instead
   A runtime that Xcode picked for one of its SDKs (`xcrun simctl runtime match list`) is protected: Xcode's build tools can need it, also when building for a real device. If the runtime Xcode picked isn't installed, none is protected for that SDK. Roomier asks Xcode again right before removing a runtime, in case it picked that one after the scan. Each runtime shows its build number, so two runtimes of the same version can be told apart.
 - Docker (only while it is running): `docker builder prune --all` for the build cache, and `docker image prune --all` for images that no container uses (always Your call). Containers and volumes are never touched, because they can hold your data.
 
-These can't be put back, which is why simulator runtimes and Docker images are always Your call. Dry run skips them too.
+These can't be put back, which is why simulator runtimes and Docker images are always Your call. Unavailable simulators count as Safe: the system version they need is no longer installed, so they can't run. Dry run skips them too.
 
 ## Things Roomier cannot see without Full Disk Access
 

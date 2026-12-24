@@ -137,7 +137,7 @@
       <div class="tool"><h3>Package caches</h3><p>npm, Yarn, pip, uv, Cargo, Swift packages and Homebrew downloads. Each tool fetches what it needs again.</p></div>
       <div class="tool"><h3>Docker</h3><p>The build cache and images no container uses, cleaned by Docker's own commands. Never containers or volumes.</p></div>
       <div class="tool"><h3>AI models</h3><p>Hugging Face, Ollama, LM Studio, PyTorch and Whisper downloads, with their size and when they were last used.</p></div>
-      <div class="tool"><h3>Finished projects</h3><p><code>node_modules</code>, build folders and virtual environments, only when git says the folder is ignored and nothing is left uncommitted.</p></div>
+      <div class="tool"><h3>Finished projects</h3><p><code>node_modules</code>, build folders and virtual environments. In a git project, only when git says the folder is ignored and nothing is left uncommitted.</p></div>
       <div class="tool"><h3>Command line</h3><p><code>roomier-cli</code> comes inside the app and prints the same scans as text. It has no command that removes anything.</p></div>
     </div>
   </div>
@@ -234,7 +234,7 @@
 <section id="download" class="band get">
   <div class="wrap">
     <h2>Free while in beta</h2>
-    <p class="lead">Download Roomier, drag it to Applications, and see your Mac's storage in a minute.</p>
+    <p class="lead">Download Roomier, unzip it, drag it to Applications, and see your Mac's storage in a minute.</p>
     <div class="cta">
       <a class="btn" href="https://github.com/AbdelrahmanTheAnalyst/roomier/releases/latest/download/Roomier.zip"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 2a1 1 0 0 1 1 1v8.6l2.8-2.8a1 1 0 1 1 1.4 1.4l-4.5 4.5a1 1 0 0 1-1.4 0L4.8 10.2a1 1 0 1 1 1.4-1.4L9 11.6V3a1 1 0 0 1 1-1zM3 16a1 1 0 0 1 1-1h12a1 1 0 1 1 0 2H4a1 1 0 0 1-1-1z"/></svg>Download Roomier</a>
     </div>
@@ -254,6 +254,7 @@
         <li>Open <b>System Settings › Privacy &amp; Security</b> and scroll down. Next to "Roomier" was blocked, click <b>Open Anyway</b>.</li>
         <li>Click <b>Open Anyway</b> again and confirm with Touch ID or your password.</li>
       </ol>
+      <p style="margin-top:16px">On macOS 13 or 14 there is a shorter way: right-click Roomier in Applications, choose <b>Open</b>, then click <b>Open</b> again.</p>
       <p style="margin-top:16px">Or do the same in Terminal, after moving Roomier to Applications:</p>
       <div class="term">
         <pre><code id="cmd">xattr -dr com.apple.quarantine /Applications/Roomier.app &amp;&amp; open /Applications/Roomier.app</code></pre>
@@ -270,7 +271,7 @@
     <div class="qa">
       <div><h3>Why does it ask for Full Disk Access?</h3><p>macOS hides parts of your Library and the Trash from apps without it, so Roomier can't measure or clean them. Without it, Roomier leaves those folders out and tells you so.</p></div>
       <div><h3>Why isn't it on the App Store?</h3><p>App Store apps live in a sandbox that can't see most of your Mac, so a storage map and cleaner can't work there. You download Roomier from this page instead.</p></div>
-      <div><h3>Can I undo a clean?</h3><p>Yes. Items go to the Trash, and History has a Put Back button for each one. A few things are cleaned by their own tool, like Homebrew, Xcode simulators and Docker images. Those can't be put back, and Roomier says so before you clean.</p></div>
+      <div><h3>Can I undo a clean?</h3><p>Yes. Items go to the Trash, and History has a Put Back button for each one. A few things are cleaned by their own tool, like Homebrew, Xcode simulators and Docker images. Those can't be put back, and neither can Safe caches if you choose to delete them right away (off by default). Roomier says so before you clean.</p></div>
       <div><h3>Does it clean by itself?</h3><p>Never. It can scan once a week and warn you when space runs low, but every clean waits for you and shows a preview first.</p></div>
       <div><h3>Which Macs does it run on?</h3><p>Any Mac with macOS 13 Ventura or later, with Apple silicon or Intel. The download is one app for both.</p></div>
       <div><h3>Is it really free?</h3><p>Yes, while Roomier is in beta. There are no limits, ads or sign-ups.</p></div>

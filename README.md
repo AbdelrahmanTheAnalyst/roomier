@@ -39,7 +39,7 @@ Roomier maps everything that takes space on a Mac, from apps and big files to ca
 
 - **One safety guard decides.** Every item is checked when it is found, and again right before anything happens.
 - **Preview before every clean.** Nothing goes without a list of exactly what will go.
-- **Trash, not delete.** Files go to the Trash, and History has Put Back for each one. A few things are cleaned by their own tool (Homebrew, Xcode simulators, Docker images); those can't be put back, and Roomier says so before you clean.
+- **Trash, not delete.** Files go to the Trash, and History has Put Back for each one. A few things are cleaned by their own tool (Homebrew, Xcode simulators, Docker images); those can't be put back, and neither can Safe caches if you choose to delete them right away (off by default). Roomier says so before you clean.
 - **Dry run first.** Every clean is only simulated until you turn dry run off.
 - **Your work is protected.** Folders you protect, code projects, Blender files and their renders, iCloud Drive, Photos and Music libraries, keychains, Mail, Messages and iPhone backups are never touched.
 
@@ -65,7 +65,7 @@ Every rule is listed in [SAFETY.md](SAFETY.md).
 ## Install
 
 1. [Download Roomier](https://github.com/AbdelrahmanTheAnalyst/roomier/releases/latest/download/Roomier.zip), unzip it and drag **Roomier** to **Applications**.
-2. Roomier isn't notarized by Apple yet, so the first time macOS says it can't check it. Click **Done**, then open **System Settings › Privacy & Security**, scroll down and click **Open Anyway** next to "Roomier" was blocked. Confirm with **Open Anyway** and Touch ID or your password.
+2. Roomier isn't notarized by Apple yet, so the first time macOS says it can't check it. Click **Done**, then open **System Settings › Privacy & Security**, scroll down and click **Open Anyway** next to "Roomier" was blocked. Confirm with **Open Anyway** and Touch ID or your password. On macOS 13 or 14 you can instead right-click Roomier, choose **Open**, then click **Open** again.
 3. On first launch Roomier asks for **Full Disk Access** (so it can see your whole Library and the Trash) and suggests folders to protect.
 
 Or, in Terminal, after moving Roomier to Applications:

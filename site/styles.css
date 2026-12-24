@@ -13,7 +13,7 @@
   --on-vio-mute: #dcdaff;
   --teal: #0b6468;       /* the icon's teal, deep enough for white text */
   --on-teal-mute: #c9ecea;
-  --accent: #12a89b;
+  --accent: #12a89b; --step: #4a44d8;
   --safe: #1d9a55;
   --call: #d4711a;
   --prot: #7a7e8c;
@@ -24,7 +24,7 @@
   :root:not([data-theme=light]) {
     --bg: #0f0e19; --ink: #edecf6; --mute: #a9a7bd; --line: #262438; --soft: #171627; --card: #171627;
     --vio: #2f2a8e; --vio-2: #3a35a8; --on-vio-mute: #c9c7f5;
-    --teal: #0a3f43; --on-teal-mute: #b7dedb; --accent: #3fd0c2;
+    --teal: #0a3f43; --on-teal-mute: #b7dedb; --accent: #3fd0c2; --step: #a5a0ff;
     --safe: #45c57c; --call: #f0974a; --prot: #9a9eac;
     --shot: 0 40px 80px -30px rgba(0, 0, 0, .7), 0 0 0 1px rgba(255, 255, 255, .10);
   }
@@ -34,13 +34,13 @@
   color-scheme: dark;
   --bg: #0f0e19; --ink: #edecf6; --mute: #a9a7bd; --line: #262438; --soft: #171627; --card: #171627;
   --vio: #2f2a8e; --vio-2: #3a35a8; --on-vio-mute: #c9c7f5;
-  --teal: #0a3f43; --on-teal-mute: #b7dedb; --accent: #3fd0c2;
+  --teal: #0a3f43; --on-teal-mute: #b7dedb; --accent: #3fd0c2; --step: #a5a0ff;
   --safe: #45c57c; --call: #f0974a; --prot: #9a9eac;
   --shot: 0 40px 80px -30px rgba(0, 0, 0, .7), 0 0 0 1px rgba(255, 255, 255, .10);
 }
 
 * { box-sizing: border-box; min-width: 0; }
-html { scroll-padding-top: 76px; -webkit-text-size-adjust: 100%; }
+html { scroll-padding-top: 68px; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--bg); color: var(--ink); overflow-x: clip;
   font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -210,7 +210,7 @@ code, kbd { font: 0.88em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace
 .first h3 { font-size: 22px; }
 .first > p { color: var(--mute); margin-top: 8px; }
 .first ol { margin: 18px 0 0; padding-left: 1.4em; display: grid; gap: 10px; }
-.first ol li::marker { font-weight: 700; color: var(--vio); }
+.first ol li::marker { font-weight: 700; color: var(--step); }
 .term { margin-top: 18px; display: flex; gap: 10px; align-items: stretch; flex-wrap: wrap; }
 .term pre { flex: 1 1 320px; margin: 0; padding: 14px 16px; border-radius: 12px; background: var(--soft); box-shadow: inset 0 0 0 1px var(--line); overflow-x: auto; font-size: 14px; }
 .term button {
